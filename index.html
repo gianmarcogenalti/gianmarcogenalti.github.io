@@ -1,9 +1,4 @@
 <!DOCTYPE html>
-<!--
- - File              : index.html
- - Author            : Gianmarco Genalti
- - Last Modified Date: 07 Jan 2022 15:46:32 CEST
--->
 <html lang="en">
     <head>
         <meta charset="utf-8">
@@ -11,9 +6,7 @@
         <meta name="description" content="Pagina personale - Gianmarco Genalti">
         <meta name="author" content="Gianmarco Genalti">
         <title>Gianmarco Genalti</title>
-        <!-- Bootstrap core CSS -->
         <link href="css/bootstrap.min.css" rel="stylesheet">
-        <!-- Custom styles for this template -->
         <link href="css/custom.css" rel="stylesheet">
         <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
         <script>
@@ -34,14 +27,12 @@
         </script>
     </head>
     <body>
-        <!-- header -->
         <header>
-            <!-- Fixed navbar <nav class="navbar navbar-expand-md fixed-top bg-dark bg-udc"> -->
             <nav class="navbar navbar-expand-md fixed-top bg-light bg-udc">
                 <div class="container">
-                    <div class="col-3 mx-auto d-block">
-                        <a class="navbar-brand" href="https://gianmarcogenalti.github.io/"><b>Gianmarco Genalti</b><!-- <img src="img/udc.png" width="200" height="30" alt="UDC"> --></a>
-                    </div>
+                    <!-- <div class="col-3 mx-auto d-block">
+                        <a class="navbar-brand" href="https://gianmarcogenalti.github.io/"><b>Gianmarco Genalti</b></a>
+                    </div> -->
                     <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation"><i class="fas fa-bars"></i></button>
                     <div class="collapse navbar-collapse" id="navbarNavDropdown">
                         <ul class="navbar-nav">
@@ -49,233 +40,215 @@
                                 <a class="nav-link" href="#aboutme">&nbsp; About Me &nbsp;</a>
                             </li>
                             <li class="nav-item">
+                                <a class="nav-link" href="#experience">&nbsp; Experience &nbsp;</a>
+                            </li>
+                            <li class="nav-item">
                                 <a class="nav-link" href="#education">&nbsp; Education &nbsp;</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#publication">&nbsp; Publications &nbsp;</a>
+                                <a class="nav-link" href="#academic">&nbsp; Academic Experience &nbsp;</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#academic">&nbsp; Academic Activities &nbsp;</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#projects">&nbsp; Industrial Research &nbsp;</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#experience">&nbsp; Working Experience &nbsp;</a>
+                                <a class="nav-link" href="Genalti_Curriculum_Vitae.pdf">&nbsp; Curriculum Vitae &nbsp;</a>
                             </li>
                         </ul>
                     </div>
                 </div>
             </nav>
         </header>
-        <!-- Begin page content -->
         <main role="main" class="container">
             <div class="row">
                 <div class="col-3 mx-auto d-block">
                     <br><br>
                     <div class="row mt-5 mx-auto d-block text-center">
-                        <img src="img/profile.jpeg" class="img-fluid rounded-circle mb-3" alt="Profile picture">
+                        <img src="img/profile.png" class="img-fluid rounded-circle mb-3" alt="Profile picture">
                         <h2>Gianmarco Genalti</h2>
-                        <p class="lead"><b>Ph.D Student</b><br>Politecnico di Milano</p>
+                        <p class="lead"><b>Postdoctoral Researcher</b><br>Politecnico di Milano</p>
                     </div>
                     <hr>
                     <div class="row mx-auto d-block">
+                        <p><a href="mailto:gianmarco.genalti@polimi.it"><i class="fas fa-envelope fa-lg"></i></a>&nbsp; &nbsp;<a href="mailto:gianmarco.genalti@polimi.it">Email</a></p>
                         <p><a href="https://orcid.org/0000-0002-4472-4161"><img src="img/orcid_new.png" alt="ORCID" width="26" height="26"></a>&nbsp; &nbsp;<a href="https://orcid.org/0000-0002-4472-4161">ORCID</a></p>
                         <p><a href="https://github.com/gianmarcogenalti"><img src="img/github.png" alt="GitHub" width="26" height="26"></a>&nbsp; &nbsp;<a href="https://github.com/gianmarcogenalti">GitHub</a></p>
                         <p><a href="https://www.linkedin.com/in/gianmarco-genalti-26328a1a4/"><img src="img/linkedin_new.png" alt="LinkedIn" width="26" height="26"></a>&nbsp; &nbsp;<a href="https://www.linkedin.com/in/gianmarco-genalti-26328a1a4/">LinkedIn</a></p>
                         <p><a href="https://scholar.google.com/citations?user=b4UMI8kAAAAJ&hl=it"><img src="img/scholar_new.png" alt="Google Scholar" width="26" height="26"></a>&nbsp; &nbsp;<a href="https://scholar.google.com/citations?user=b4UMI8kAAAAJ&hl=it">Google Scholar</a></p>
-
                     </div>
                 </div>
                 <div class="col-9">
                     <br><br>
                     <section id="aboutme" class="mt-5" align="justify">
                         <h3 class="display-5">About Me</h3><hr>
-                        Gianmarco Genalti is a Ph.D. student at the Artificial Intelligence and Robotic Laboratory (AIRLab) at the Department of Electronics, Information, and Bioengineering of Politecnico di Milano.
-                        He graduated in Mathematical Engineering M.Sc. at Politecnico di Milano in 2021, in the Statistical Learning track.
-                        During his studies, he worked as Data Scientist and Applied Scientist, while performing academic research on multiple topics.
-                        Currently, he's also working on industrial research projects as a research collaborator of the AI research center of Politecnico di Milano.
-                         <!---<br><br>
-                          Download my <a href="https://gianmarcogenalti.github.io/cv.pdf">Curriculum Vitae</a>.--->
+                        Gianmarco Genalti is a Postdoctoral Researcher (Contrattista di Ricerca) at the Department of Electronics,
+                         Information and Bioengineering (DEIB) of Politecnico di Milano. He received his PhD cum laude in Data Analytics and 
+                         Decision Sciences from Politecnico di Milano in February 2026, with a thesis titled Multi-Armed Bandits in 
+                         Dynamic Environments and Heavy-Tailed Rewards. His doctoral studies included a semester as a visiting researcher at
+                          the CREST institute of ENSAE in Paris, France. Before pursuing his PhD, he worked as a Data Scientist for Philip Morris International 
+                          (Switzerland) and ML cube (Italy), developing tools for the dynamic pricing of products. Motivated by these industry applications, 
+                          his research now bridges theory and practice in multi-armed bandits, online learning, and reinforcement learning, with regular
+                           publications in premier conferences like NeurIPS, ICML, COLT, and AISTATS. During his PhD, he also served as an AI research 
+                           scientist and task leader on several public and industry-funded projects, contributing to ~€1.5 million in institutional funding.
+                            He is currently main organizer of the sixth Reinforcement Learning Summer School (RLSS), to be hosted at Politecnico di Milano in June 2026.
                     </section>
+                    <section id="experience" class="mt-5">
+                        <h3 class="display-5">Experience</h3><hr>
+                        <p>
+                            <b>Postdoctoral Researcher (Contratto di Ricerca)- <i>Politecnico di Milano (DEIB)</i></b> (Milan, Mar 2026 - Present)<br>
+                            Research Programme: Unified Learning from Diverse Human Feedback.
+                        </p>
+                        <p>
+                            <b>Visiting Researcher - <i>CREST, ENSAE Paris</i> </b> (Paris, Mar 2025 - May 2025)<br>
+                            <i>Research Programme:</i> Learning-Augmented Online Algorithms for Scheduling<br>
+                            <i>Research Supervisor:</i> Prof. Vianney Perchet
+                        </p>
+                        <p>
+                            <b>Research Fellow (Assegno di Ricerca) - <i>Politecnico di Milano (DIG)</i></b> (Milan, Jan 2022 - Nov 2022)<br>
+                            Research Programme: Artificial intelligence applications to support process engineering.
+                        </p>
+                        <p>
+                            <b>Applied Scientist - <i>ML cube</i></b> (Milan, Mar 2021 - Dec 2021)<br>
+                            Part of a consultancy project for an e-commerce aimed at developing an AI product for the dynamic pricing of 11000+ products.
+                        </p>
+                        <p>
+                            <b>Data Scientist - <i>Philip Morris International</i></b> (Lausanne, Aug 2020 - Jan 2021)<br>
+                            Full stack development of an innovative machine learning model based on prices elasticities for sales time series forecasting.
+                        </p>
+                    </section>
+                    
                     <section id="education" class="mt-5">
                         <h3 class="display-5">Education</h3><hr>
                         <p>
-                            <b>Ph.D. Student in Data Analytics and Decision Sciences - <i>Politecnico di Milano</i> </b> (Nov 2022 - now)<br>
-                            <i>Research topics:</i> Multi-Armed Bandits, Online Learning, Reinforcement Learning, Industrial Applications of AI<br>
+                            <b>Ph.D. in Data Analytics and Decision Sciences - <i>Politecnico di Milano</i> </b> (Nov 2022 - Feb 2026)<br>
+                            <i>Thesis:</i> Multi-Armed Bandits in Dynamic Environment and Heavy-Tailed Rewards. (Awarded cum laude)<br>
+                            <i>Supervisors:</i> Prof. Nicola Gatti, Prof. Nicolò Cesa-Bianchi
                         </p>
                         <p>
                             <b>M.Sc. in Mathematical Engineering - <i>Politecnico di Milano</i> </b> (Sep 2019 - Dec 2021)<br>
-                            <i>Main focus:</i> Statistics and Machine Learning <br>
-                            <i>Relevant coursework:</i> Statistics, Machine Learning, Online Learning, Mathematical Analysis, Discrete Mathematics, Algorithmic Game Theory, Operational Research, Parallel Computing.
+                            <i>Main focus:</i> Statistical Learning <br>
+                            <i>Thesis:</i> A Multi-Armed Bandit Approach to Dynamic Pricing
                         </p>
                         <p>
                             <b>B.Sc. in Mathematical Engineering - <i>Politecnico di Milano</i> </b> (Sep 2016 - Mar 2020)<br>
-                            <i>Relevant coursework:</i> Calculus, Statistics, Probability, Numerical Analysis, Linear Algebra and Geometry, Physics, Applied Physics.
-                        </p>
-                    </section>
-                    <section id="publications" class="mt-5">
-                        <h3 class="display-5">Publications & Research Activity</h3><hr>
-                        <p>
-                        <b>[COLT24]</b> <u>Gianmarco Genalti</u>, Lupo Marsigli, Nicola Gatti and Alberto Maria Metelli. (ε,u)-Adaptive Regret Minimization in Heavy-Tailed Bandits. To appear in Conference on Learning Theory, 2024.
-                        <br>
-                            <a href="">[Link - To Appear]</a>
-                            <a href="">[Paper - To Appear]</a>
-                            <a href="">[Poster - To Appear]</a>
-                            <a href="">[Slides - To Appear]</a>
-                        </p>
-                        <p>
-                        <b>[ICML24a]</b> <u>Gianmarco Genalti</u>, Marco Mussi, Nicola Gatti, Marcello Restelli, Matteo Castiglioni, Alberto Maria Metelli. Graph-Triggered Rising Bandits. To appear in International Conference on Machine Learning, 2024. 
-                        <br>
-                            <a href="">[Link - To Appear]</a>
-                            <a href="">[Paper - To Appear]</a>
-                            <a href="">[Poster - To Appear]</a>
-                    </p>
-                        <p>
-                        <b>[ICML24b]</b> Jacopo Germano, Francesco E. Stradi, <u>Gianmarco Genalti</u>, Matteo Castiglioni, Alberto Marchesi, Nicola Gatti. Online Learning in CMDPs: Handling Stochastic and Adversarial Constraints. To appear in International Conference on Machine Learning, 2024. 
-                        <br>
-                            <a href="">[Link - To Appear]</a>
-                            <a href="">[Paper - To Appear]</a>
-                            <a href="">[Poster - To Appear]</a>
-                    </p>
-                        <p>
-                        <b>[AISTATS24]</b> Francesco Bacchiocchi*, <u>Gianmarco Genalti</u>*, Davide Maran*, Marco Mussi*, Marcello Restelli, Nicola Gatti and Alberto Maria Metelli. Autoregressive Bandits. International Conference on Artificial Intelligence and Statistics, 2024.
-                        <br>
-                            <a href="https://proceedings.mlr.press/v238/bacchiocchi24a.html">[Link]</a>
-                            <a href="papers/autoregressive/autoregressive.pdf">[Paper]</a>
-                            <a href="papers/autoregressive/autoregressive_poster.pdf">[Poster]</a>
-                            <a href="papers/autoregressive/slides.pdf">[Slides]</a>
-                    </p>
-                        <p>
-                        <b>[IJCAI24]</b> <u>Gianmarco Genalti</u>, Gabriele Corbo, Tommaso Bianchi, Marco Missaglia, Luca Negri, Andrea Sala, Luca Magri, Giacomo Boracchi, Giovanni Miragliotta, Nicola Gatti. Enhancing Manufacturing with AI-powered Process Design. To appear in The 33rd International Joint Conference on Artificial Intelligence, 2024.
-                        <br>
-                            <a href="">[Link - To Appear]</a>
-                            <a href="papers/agrati/agrati.pdf">[Paper]</a>
-                            <a href="https://www.youtube.com/watch?v=VIbdyFuHxww&t=1s">[Video Presentation]</a>
-                    </p>
-                        <p>
-                        <b>[AAAI23]</b> Marco Mussi*, <u>Gianmarco Genalti</u>*, Alessandro Nuara, Francesco Trovò, Nicola Gatti and Marcello Restelli. Dynamic Pricing with Volume Discounts in Online Settings. Proceedings of the AAAI Conference on Artificial Intelligence, 2023. 
-                        <br>
-                            <a href="https://ojs.aaai.org/index.php/AAAI/article/view/26845">[Link]</a>
-                            <a href="papers/volumediscounts/volumediscount.pdf">[Paper]</a>
-                            <a href="papers/volumediscounts/poster.pdf">[Poster]</a>
-                            <a href="papers/volumediscounts/slides.pdf">[Slides]</a>
-                            <a href="papers/volumediscounts/award.pdf">[Award]</a>
-                    </p>
-                        <p>
-                        <b>[KDD22]</b> Marco Mussi, <u>Gianmarco Genalti</u>, Francesco Trovò, Alessandro Nuara, Nicola Gatti and Marcello Restelli. Pricing the Long Tail by Explainable Product Aggregation and Monotonic Bandits. Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining, 2022. (Oral Presentation - 54/753 - top 7%) 
-                        <br>
-                            <a href="https://dl.acm.org/doi/abs/10.1145/3534678.3539142">[Link]</a>
-                            <a href="papers/longtail/longtail.pdf">[Paper]</a>
-                            <a href="papers/longtail/poster.pdf">[Poster]</a>
-                            <a href="papers/longtail/slides.pdf">[Slides]</a>
-
-                    </p>
-                        <p>
-                        <b>[BMJ21]</b> Marta Spreafico, Francesca Ieva, Francesca Arlati, Federico Capello, Federico Fatone, Filippo Fedeli, <u>Gianmarco Genalti</u>, Jakob Anninga, Hans Gelderblom, Marta Fiocco. Novel longitudinal Multiple Overall Toxicity (MOTox) score to quantify adverse events experienced by patients during chemotherapy treatment: a retrospective analysis of the MRC BO06 trial in osteosarcoma. BMJ open (Q1 Scimago), Dec. 2021.
-                        <br>
-                            <a href="https://bmjopen.bmj.com/content/11/12/e053456.abstract">[Link]</a>
-                            <a href="papers/osteosarcoma/osteosarcoma.pdf">[Paper]</a>
-                    </p>   
-                        <p>
-                        <b>[Technical Note 2025]</b> <u>Gianmarco Genalti</u> and Alberto Maria Metelli. A Regret Lower Bound for u-Adaptive Heavy-Tailed Bandits<br>
-                            <a href="papers/lowerboundheavytail/technicalnoteHT.pdf">[Note]</a>
-                    </p>   
-                    <section>
-                        <h4 class="display-5">Reviewer for International Conferences</h4><hr>
-                        <p>
-                            NeurIPS 2023 (1) - ICLR 2024 (2) - ICML 2024 (6).
+                            <i>Thesis:</i> A MiniMax Theorem applications to Machine Learning and Portfolio Optimization
                         </p>
                     </section>
 
-                    </section>
+                    <!-- <section id="publications" class="mt-5">
+                        <h3 class="display-5">Selected Publications</h3><hr>
+                        <p>
+                            <b>[JMLR26]</b> <u>Gianmarco Genalti</u>, Marco Mussi, Nicola Gatti, Marcello Restelli, Matteo Castiglioni, Alberto Maria Metelli. Bridging Rested and Restless Bandits with Graph-Triggering: Rising and Rotting. <i>Journal of Machine Learning Research (JMLR)</i>, 2026.
+                        </p>
+                        <p>
+                            <b>[AISTATS26]</b> <u>Gianmarco Genalti</u>, Sujay Bhatt, Nicola Gatti, Alberto Maria Metelli. Catoni-Style Change Point Detection for Regret Minimization in Piecewise-Stationary Heavy-Tailed Bandits. <i>International Conference on Artificial Intelligence and Statistics (AISTATS)</i>, 2026.
+                        </p>
+                        <p>
+                            <b>[NeurIPS25a]</b> <u>Gianmarco Genalti</u>, Francesco Emanuele Stradi*, Matteo Castiglioni, Alberto Marchesi, Nicola Gatti. Data-Dependent Regret Bounds for Constrained MABs. <i>Annual Conference on Neural Information Processing Systems (NeurIPS)</i>, 2025.
+                        </p>
+                        <p>
+                            <b>[NeurIPS25b]</b> Cristiano Migali, Marco Mussi, <u>Gianmarco Genalti</u>, Alberto Maria Metelli. Tightening Regret Lower and Upper Bounds in Restless Rising Bandits. <i>Annual Conference on Neural Information Processing Systems (NeurIPS)</i>, 2025.
+                        </p>
+                        <p>
+                            <b>[COLT25]</b> <u>Gianmarco Genalti</u> and Alberto Maria Metelli. Open Problem: Regret Minimization in Heavy-Tailed Bandits with Unknown Distributional Parameters. <i>Annual Conference on Learning Theory (COLT)</i>, 2025.
+                        </p>
+                        <p>
+                            <b>[COLT24]</b> <u>Gianmarco Genalti</u>, Lupo Marsigli, Nicola Gatti and Alberto Maria Metelli. (ε,u)-Adaptive Regret Minimization in Heavy-Tailed Bandits. <i>Conference on Learning Theory (COLT)</i>, 2024.
+                        </p>
+                        <p>
+                            <b>[ICML24a]</b> <u>Gianmarco Genalti</u>, Marco Mussi, Nicola Gatti, Marcello Restelli, Matteo Castiglioni, Alberto Maria Metelli. Graph-Triggered Rising Bandits. <i>International Conference on Machine Learning (ICML)</i>, 2024. 
+                        </p>
+                        <p>
+                            <b>[ICML24b]</b> Jacopo Germano, Francesco E. Stradi, <u>Gianmarco Genalti</u>, Matteo Castiglioni, Alberto Marchesi, Nicola Gatti. Online Learning in CMDPs: Handling Stochastic and Adversarial Constraints. <i>International Conference on Machine Learning (ICML)</i>, 2024. 
+                        </p>
+                        <p>
+                            <b>[AISTATS24]</b> Francesco Bacchiocchi*, <u>Gianmarco Genalti</u>*, Davide Maran*, Marco Mussi*, Marcello Restelli, Nicola Gatti and Alberto Maria Metelli. Autoregressive Bandits. <i>International Conference on Artificial Intelligence and Statistics (AISTATS)</i>, 2024.
+                        </p>
+                        <p>
+                            <b>[IJCAI24]</b> <u>Gianmarco Genalti</u>, Gabriele Corbo, Tommaso Bianchi, Marco Missaglia, Luca Negri, Andrea Sala, Luca Magri, Giacomo Boracchi, Giovanni Miragliotta, Nicola Gatti. Enhancing Manufacturing with AI-powered Process Design. <i>International Joint Conference on Artificial Intelligence (IJCAI)</i>, 2024.
+                        </p>
+                        <p>
+                            <b>[AAAI23]</b> Marco Mussi*, <u>Gianmarco Genalti</u>*, Alessandro Nuara, Francesco Trovò, Nicola Gatti and Marcello Restelli. Dynamic Pricing with Volume Discounts in Online Settings. <i>Proceedings of the AAAI Conference on Artificial Intelligence</i>, 2023. (Winner of the 2023 IAAI Deployed Application Award)
+                        </p>
+                        <p>
+                            <b>[KDD22]</b> Marco Mussi, <u>Gianmarco Genalti</u>, Francesco Trovò, Alessandro Nuara, Nicola Gatti and Marcello Restelli. Pricing the Long Tail by Explainable Product Aggregation and Monotonic Bandits. <i>ACM SIGKDD</i>, 2022. (Oral Presentation - top 7%) 
+                        </p>
+                    </section> -->
+
                     <section id="academic" class="mt-5">
-                        <h3 class="display-5">Academic Activites</h3><hr>
+                        <h3 class="display-5">Academic Activities</h3><hr>
                         <section>
                             <p>
-                                <b>Teaching Assistant, Online Learning and Applications - <i>Politecnico di Milano</i> </b> (Feb 2024 - July 2024)<br>
+                                <b>Main Organizer</b>, 6th Reinforcement Learning Summer School (RLSS 2026) - <i>Politecnico di Milano</i> (Jan 2024 - Jun 2026)
                             </p>
                             <p>
-                                <b>Teaching Assistant, Statistical Modelling and Stochastic Processes - <i>Politecnico di Milano</i> </b> (Sep 2023 - Feb 2024)<br>
-                            </p>
-                            <section>
-                                <h4 class="display-5">Supervised Master Theses</h4><hr>
-                                <p>
-                                Marco Lucchini. <i>Designing a Reinforcement Learning-Based System for Optimal Odds Selection in Sports Betting</i>. 2023.
+                                <b>Teaching Assistant, Online Learning and Applications</b> - <i>Politecnico di Milano</i> (2024, 2026)
                             </p>
                             <p>
-                                Gabriele Corbo. <i>Planning in Manufacturing with Data-driven Heuristics</i>. 2023.
+                                <b>Teaching Assistant, Statistical Models and Stochastic Processes</b> - <i>Politecnico di Milano</i> (2023, 2024, 2025)
                             </p>
-                            <p>
-                                Marco Bonalumi. <i>An Online Learning Algorithm for Real-Time Bidding</i>. 2023.
-                            </p>
-                            <p>
-                                Lupo Marsigli. <i>Towards fully-adaptive regret minimization in heavy-tailed bandits</i>. 2023.
-                            </p>
-                            <p>
-                                Vittorio Arianna. <i>Multi-armed bandits for joint pricing and advertising</i>. 2023.
-                            </p>
-                            <p>
-                                Francesco Fulco Gonzales. <i>Stochastic linear bandits with global-local structure</i>. 2023.
-                            </p>
-                            <p>
-                                Davide Cairoli. <i>Forecasting gas demand and optimizing set-point pressure for efficient gas distribution networks</i>. 2023.
-                            </p>
-                            </section>
                         </section>
-                    </section>
-                    <section id="projects" class="mt-5">
-                        <h3 class="display-5">Industrial Research Projects</h3><hr>
+                        <!-- <section class="mt-4">
+                            <h4 class="display-5">Supervised Master Theses</h4><hr>
+                            <ul class="list-unstyled">
+                                <li>Cristiano Migali. <i>Towards closing the gap in Restless Rising Bandits</i>. July 2025.</li>
+                                <li>Michele Simeone. <i>A theory-driven approach to Large Language Models alignment with human feedback</i>. April 2025.</li>
+                                <li>Fabio Raffaeli. <i>A machine learning approach to funding rounds prediction in startups</i>. December 2024.</li>
+                                <li>Marco Lucchini. <i>Designing a Reinforcement Learning-Based System for Optimal Odds Selection in Sports Betting</i>. December 2023.</li>
+                                <li>Gabriele Corbo. <i>Planning in Manufacturing with Data-driven Heuristics</i>. December 2023.</li>
+                                <li>Marco Bonalumi. <i>An Online Learning Algorithm for Real-Time Bidding</i>. December 2023.</li>
+                                <li>Lupo Marsigli. <i>Towards fully-adaptive regret minimization in heavy-tailed bandits</i>. October 2023.</li>
+                                <li>Vittorio Arianna. <i>Multi-armed bandits for joint pricing and advertising</i>. October 2023.</li>
+                                <li>Francesco Fulco Gonzales. <i>Stochastic linear bandits with global-local structure</i>. May 2023.</li>
+                                <li>Davide Cairoli. <i>Forecasting gas demand and optimizing set-point pressure for efficient gas distribution networks</i>. May 2023.</li>
+                            </ul>
+                        </section>
+                        <section class="mt-4">
+                            <h4 class="display-5">Reviewer Activity</h4><hr>
+                            <p><b>Conferences:</b> NeurIPS, ICML, AISTATS, AAAI, ICLR.<br>
+                               <b>Journals:</b> Transactions on Machine Learning Research (TMLR), Transaction on Neural Networks and Learning Systems, Machine Learning Journal.
+                            </p>
+                        </section>
+                    </section> -->
+
+                    <!-- <section id="projects" class="mt-5">
+                        <h3 class="display-5">Research Projects & Grants</h3><hr>
                         <p>
-                            <b>Process Planning in Metal Manifacturing</b> (<a href="https://www.agrati.com">Agrati</a> - PoliMi AIRIC, Jan 2022 - now)<br>
-                            Conceptualization of the planning problem underlying bolt manufacturing. Development of an optimization strategy to compute the production cycle starting from the technical drawing of a new component. Submission of a demo paper to IJCAI 2024 (see the work <a href="https://www.youtube.com/watch?v=VIbdyFuHxww">here</a>).
+                            <b>DICE - Supporting Digital Transformation in Competition Law Enforcement</b> (European Union, Nov 2025 - Present)<br>
+                            Role: Task Leader and Teaching Faculty. Budget: €700.000 (to PoliMi).
                         </p>
                         <p>
-                            <b>Startup Investment Forecasting and Intelligence</b> (<a href="https://lutech.group/it">Lutech</a> - PoliMi AIRIC, Jan 2024 - now)<br>
-                            Analysis of large unstructured datasets for startup value prediction. Development of data-driven investment strategies.
+                            <b>LUCE - Lutech Campus Ecosystem</b> (Regione Puglia & Lutech, Jan 2024 - Dec 2024)<br>
+                            Role: AI Research Scientist. Creation of a platform to support startup ecosystems.
                         </p>
                         <p>
-                            <b>Reinforcement Learning for Odds Optimization in Sports Betting</b> (<a href="https://snaitech.it">Snaitech</a> - PoliMi AIRIC, Mar 2022 - now)<br>
-                            Development of a model-based reinforcement learning algorithm to propose odds in sports betting.
+                            <b>Calibration of Human Sales Forecasting through Machine Learning</b> (Miniconf SpA, May 2025 - Present)<br>
+                            Role: Project Manager and Senior AI Research Scientist.
                         </p>
                         <p>
-                            <b>Forecasting Gas Demand and Distribution Network Optimization </b> (<a href="https://www.terranovasoftware.eu">Terranova Software</a> - PoliMi AIRIC, Jan 2022 - May 2023)<br>
-                            Development of a forecasting model for real-time gas demand in different Italian cities. Development of a strategy for distribution network optimization under physical and economical constraints.
-                        </p>
-                    </section>
-                    <section id="working experience" class="mt-5">
-                        <h3 class="display-5">Working Experience</h3><hr>
-                        <p>
-                            <b>AI Research Scientist - <i><a href="airic.polimi.it">AIRIC</a>, Politecnico di Milano</i></b> (Milan, Jan 2021 - now)<br>
-                            Member of the AI industrial research group (AIRIC), working in multiple joint projects between industry and academy.
+                            <b>Machine Learning for Non-Intrusive Load Monitoring</b> (TaDa Srl, Jan 2025 - Nov 2025)<br>
+                            Role: AI Research Scientist.
                         </p>
                         <p>
-                            <b>Applied Scientist - <i> <a href="https://www.mlcube.com/home-it/ML">ML cube</a></i></b> (Milan, Feb 2021 - Dec 2021)<br>
-                            Member of the development team of an innovative product for the dynamic pricing of products in e-commerce.
+                            <b>Reinforcement Learning for Odds Optimization in Sports Betting</b> (Snaitech, May 2022 - Apr 2024)<br>
+                            Role: AI Research Scientist. Development of an RL algorithm to propose odds in sports betting.
                         </p>
                         <p>
-                            <b>Data Scientist - <i><a href="https://www.pmi.com">Philip Morris International</a></i></b> (Lausanne, Aug 2020 - Jan 2021)<br>
-                            Member of the Business Intelligence and Data Science team of the PMI Duty Free office in Lausanne (CH).
-                        </p>
-                        <!---<p>
-                            <b>IT Manager - <i>Association of Mathematical Engineers</i> </b> (Milan, Jun 2019 - Jun 2021)<br>
-                            <i>Member of the executive board of Politecnico's largest association.</i>
+                            <b>Process Planning in Metal Manufacturing</b> (Agrati SpA, Jan 2022 - Dec 2024)<br>
+                            Role: AI Research Scientist. Artificial Intelligence in Process Engineering.
                         </p>
                         <p>
-                            <b>Football Referee - <i>Association of Italian Referees</i> </b> (Arezzo, Feb 2014 - Aug 2018)<br>
-                            <i>Refereed more than 150 football matches on provincial and regional level.</i>
-                        </p>--->
-                    </section>
+                            <b>Forecasting Gas Demand and Distribution Network Optimization</b> (Terranova Software, Jan 2022 - May 2023)<br>
+                            Role: AI Research Scientist. Forecasting gas demand and optimizing set-point pressure.
+                        </p>
+                    </section> -->
+
                     <br>
                 </div>
             </div>
         </main>
         <footer class="footer">
             <div class="container">
-                <span class="text-muted"> © 2024 - Gianmarco Genalti</span>
+                <span class="text-muted"> © 2026 - Gianmarco Genalti</span>
             </div>
         </footer>
-        <!-- Bootstrap core JS at the end of the document so the pages load faster -->
         <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
         <script>window.jQuery || document.write('<script src="js/jquery-slim.min.js"><\/script>')</script>
         <script src="js/popper.min.js"></script>
